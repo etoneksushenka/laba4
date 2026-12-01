@@ -94,22 +94,3 @@ python -m unittest -v
 ```bash
 python -m unittest -v
 ```
-
-## Структура файлов лабораторной работы
-
-```text
-.
-├── circle.py
-├── square.py
-├── test_circle.py
-├── test_square.py
-├── README.md
-├── docs/
-│   └── README.md        # документация предыдущей лабораторной
-├── .gitignore
-└── .github/
-    └── workflows/
-        └── tests.yml
-```
-
-GitHub Actions автоматически запускает тесты при отправке изменений (`push`) и создании pull request.
